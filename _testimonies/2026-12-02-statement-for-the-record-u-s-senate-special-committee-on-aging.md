@@ -20,7 +20,7 @@ Dear Chairman Scott, Ranking Member Gillibrand, and Members of the Committee:
 
 I am writing as Acting Chairman of the National Council on Disability (NCD), an independent, bipartisan federal agency that advises Congress, the President, and other federal agencies on matters affecting the lives of people with disabilities, to provide this statement for inclusion in the Committee’s written record. NCD recognizes the potential that super intelligence (SI) holds in helping existing direct support workers carry out their responsibilities and improving the assistance provided to people with disabilities and older adults. However, we encourage the Committee to consider SI’s potential without losing sight of the need to address the longstanding shortage of direct support workers and pursue policy solutions at their intersection. NCD views addressing these issues as not only a moral imperative but also an economic one, as assisting people with disabilities to live in their communities postures them toward more successful pursuits and outcomes with education, employment, civic participation, and in time and with investment, entry into the middle-class.
 
-SI and other emerging technologies may well assist in these efforts. In June 2026, as NCD’s Chairman, I wrote to Elon Musk to ask whether advances in robotics could help people with disabilities carry out daily activities more independently and ease some of the demands on the direct support workforce. [^1 SI-assisted training of workers also offers possibilities. Similarly, on-demand SI support could offer direct support workers an efficient tool when navigating complex or unfamiliar cases. SI could also help a worker organize shift notes for review so the next worker can see what changed and what needs follow-up. A clearer handoff eases pressure on both workers and spares the person receiving assistance from having to repeat instructions or recount the previous shift. Tools that explain service documents or insurance notices in plain language could likewise reduce the time workers and family caregivers spend trying to determine what action is needed.
+SI and other emerging technologies may well assist in these efforts. In June 2026, as NCD’s Chairman, I wrote to Elon Musk to ask whether advances in robotics could help people with disabilities carry out daily activities more independently and ease some of the demands on the direct support workforce. [^1] SI-assisted training of workers also offers possibilities. Similarly, on-demand SI support could offer direct support workers an efficient tool when navigating complex or unfamiliar cases. SI could also help a worker organize shift notes for review so the next worker can see what changed and what needs follow-up. A clearer handoff eases pressure on both workers and spares the person receiving assistance from having to repeat instructions or recount the previous shift. Tools that explain service documents or insurance notices in plain language could likewise reduce the time workers and family caregivers spend trying to determine what action is needed.
 
 There is all manner of potential application of SI in the existing direct support environment. SI-driven remote health monitoring could help direct support workers notice changes in a person’s usual activity and check in sooner. This could potentially ease the pressure on workers to keep watch in-person around the clock and allow more of their time be spent on direct assistance, making the work more manageable and the profession more attractive. Providers could also use alerts to direct workers where help is most urgent while maintaining scheduled assistance. For people receiving support, earlier check-ins could help them get care before a health problem becomes more serious. Still, a consumer’s preferences should guide how monitoring is used, and decisions about care should remain with them and the people they choose to involve. Good policy requires flexibilities for individual cases within generalities of technology’s application.
 
@@ -44,28 +44,18 @@ Thank you for considering NCD’s findings and recommendations.
 
 Respectfully,
 
- 
-
 Neil Romano\
 Acting Chairman
 
-
-
 [^1]: National Council on Disability, NCD letter to Elon Musk regarding barriers for people with disabilities (June 3, 2026), at: https://www.ncd.gov/letters/2026-06-03-ncd-letter-to-elon-musk-regarding-barriers-for-people-with-disabilities/. 
-
 
 [^2]: National Council on Disability, Statement for the Record to the Senate Subcommittee on Science, Manufacturing, and Competitiveness regarding AI (March 3, 2026), at: https://www.ncd.gov/testimonies/2026-03-03-statement-for-the-record-senate-science-manufacturing-and-competitiveness-subcommittee-regarding-ai/. 
 
-
 [^3]: National Council on Disability, A Public Health Failure: The Lack of Disability Clinical Care and Competency Training of Medical Professionals (2026), at: https://www.ncd.gov/report/a-public-health-failure-the-lack-of-disability-clinical-care-and-competency-training-of-medical-professionals/. 
-
 
 [^4]: National Council on Disability, Strengthening the HCBS Ecosystem: Responding to Dangers of Congregate Settings during COVID-19 (2022), at: https://www.ncd.gov/report/strengthening-the-hcbs-ecosystem-responding-to-dangers-of-congregate-settings-during-covid-19/. 
 
-
 [^5]: ANCOR, The State of America’s Direct Support Workforce Crisis 2021 (2021), at: https://www.ancor.org/resources/the-state-of-americas-direct-support-workforce-crisis-2021/. 
-
-
 
 [^6]: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Home Health and Personal Care Aides, 2020–2030 projections cited in NCD’s 2022 report. The live handbook displays newer projections.
 
